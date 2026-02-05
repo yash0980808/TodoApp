@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<title>Welcome Page</title>
+<style type="text/css">
+</style>
+</head>
+<body>
+
+<div class=conatiner>
+	<h1>Welcome to the Welcome page !!!</h1>
+	Name:
+	<span th:text="${name}"></span> Paaword:
+	<span th:text="${password}"></span>
+	
+	<a th:href="@{listoftodos}" > Manage Your Todos</a>
+</div>
+</body>
+</html>

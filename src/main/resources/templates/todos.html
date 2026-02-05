@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link th:href="@{/webjars/bootstrap/5.3.8/css/bootstrap.min.css}" rel="stylesheet">
+    <title>Update Todo Page</title>
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+    <h1>ENTER THE DETAILS</h1>
+
+    <form th:action="@{/save-todo}" th:object="${todo}" method="post">
+
+        <input type="hidden" th:field="*{id}" />
+        <input type="hidden" th:field="*{done}" />
+        <input type="hidden" th:field="*{username}" />
+
+        <!-- Target Date -->
+        <label class="form-label">Target Date:</label>
+        <input type="date" th:field="*{completionDate}" class="form-control" required />
+
+        <br>
+
+        <!-- Description -->
+        <label class="form-label">Description:</label>
+        <input type="text" th:field="*{description}" class="form-control" required />
+
+        <br>
+
+        <button type="submit" class="btn btn-success">
+            Update Todo
+        </button>
+ 
+    </form>
+    
+    
+
+</div>
+
+<script th:src="@{/webjars/bootstrap/5.3.8/js/bootstrap.bundle.min.js}"></script>
+
+</body>
+</html>
