@@ -6,7 +6,7 @@ import jakarta.validation.constraints.Size;
 
 public class Todo {
 	
-	
+	/////
 	///CONSTRUCTOR
 	public Todo(int id, String username, String description, LocalDate completionDate, boolean done) {
 		super();

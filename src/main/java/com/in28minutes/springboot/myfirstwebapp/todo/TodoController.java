@@ -45,12 +45,12 @@ public class TodoController {
 		model.addAttribute("todo", todo);
 		todoService.AddnewTodo(username,description,date,false);
 		
-		
+		////
 		return "todos";
 		
 	}
 	
-//	
+//	///
 //	@RequestMapping(value ="add-todo" ,method = RequestMethod.POST)
 //	public String Addnewtodopage(@Valid @ModelAttribute("todo") Todo todo,ModelMap model) {
 ////		if(result.hasErrors()) {

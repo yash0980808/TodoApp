@@ -1,7 +1,5 @@
 package com.in28minutes.springboot.myfirstwebapp.login;
 
-import java.net.PasswordAuthentication;
-
 import org.springframework.stereotype.Service;
 
 @Service
@@ -14,3 +12,4 @@ public class AuthenticationService {
 		return isValidname && isValidpassword;
 	}
 }
+////

@@ -24,6 +24,7 @@ public class LoginController {
 
 		return "login";
 	}
+	////////
 
 	@RequestMapping(value = "login", method = RequestMethod.POST)
 	public String Gotowelcomepage(@RequestParam String name, @RequestParam String password, ModelMap map) {
